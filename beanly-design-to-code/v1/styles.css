@@ -1,0 +1,30 @@
+/* v1: translated from get_design_context of the UNREFINED design (frame 3:5).
+   Sections use hard-coded hex/px because the design had no variables bound there.
+   Class names mirror the meaningless layer names ("Frame", "Rectangle", text content). */
+.frame { width:100%; max-width:1440px; margin:0 auto; background:#faf7f2; display:flex; flex-direction:column; }
+.frame-2 { display:flex; align-items:center; gap:64px; padding:96px 64px; }
+.frame-3 { flex:1 0 0; min-width:0; display:flex; flex-direction:column; gap:24px; }
+.text-1 { margin:0; font:700 56px/64px "Inter",sans-serif; color:#1f1a17; }
+.text-2 { margin:0; font:400 16px/24px "Inter",sans-serif; color:#6b625b; }
+.frame-4 { display:flex; gap:16px; }
+.rectangle { width:560px; height:480px; flex:none; border-radius:24px; background:#e5ddd3; }
+
+.frame-5 { display:flex; flex-direction:column; align-items:center; gap:64px; padding:96px 64px; }
+.text-3 { margin:0; font:700 36px/44px "Inter",sans-serif; color:#1f1a17; }
+.frame-6 { position:relative; width:100%; height:272px; }
+.frame-7 { position:absolute; top:0; width:416px; height:272px; background:#fff; border:1px solid #e5ddd3; border-radius:12px; }
+.frame-8 { position:absolute; left:31px; top:31px; width:56px; height:56px; border-radius:999px; background:#d9a441; }
+.text-4 { position:absolute; left:31px; top:111px; margin:0; font:600 24px/32px "Inter",sans-serif; color:#1f1a17; white-space:nowrap; }
+.text-5 { position:absolute; left:31px; top:151px; width:352px; margin:0; font:400 16px/24px "Inter",sans-serif; color:#6b625b; }
+.frame-9 { display:flex; gap:32px; }
+
+.frame-10 { padding:96px 64px; }
+.frame-11 { display:flex; align-items:center; gap:64px; padding:64px; border-radius:24px; background:#6f4e37; }
+.frame-12 { flex:1 0 0; display:flex; flex-direction:column; gap:16px; color:#fff; }
+.text-6 { margin:0; font:700 36px/44px "Inter",sans-serif; }
+.text-7 { margin:0; font:400 16px/24px "Inter",sans-serif; }
+.frame-13 { width:400px; flex:none; display:flex; flex-direction:column; gap:16px; padding:24px; border-radius:12px; background:#fff; }
+
+.frame-14 { display:flex; align-items:center; justify-content:space-between; padding:32px 64px; }
+.text-8 { font:600 24px/32px "Inter",sans-serif; color:#6f4e37; }
+.text-9 { font:400 14px/20px "Inter",sans-serif; color:#6b625b; }

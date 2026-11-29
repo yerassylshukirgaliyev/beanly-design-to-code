@@ -1,0 +1,31 @@
+/* Design tokens exported from Figma collection "Tokens" (file luVk0h2jBUUeF6N2pBz4rv).
+   Names match the WEB code syntax set on the Figma variables. */
+:root {
+  --color-primary: #6f4e37;
+  --color-primary-hover: #5a3f2c;
+  --color-on-primary: #ffffff;
+  --color-bg: #faf7f2;
+  --color-surface: #ffffff;
+  --color-text: #1f1a17;
+  --color-text-muted: #6b625b;
+  --color-border: #e5ddd3;
+  --color-error: #b3261e;
+
+  --space-4: 4px;  --space-8: 8px;  --space-16: 16px; --space-24: 24px;
+  --space-32: 32px; --space-64: 64px; --space-96: 96px;
+
+  --radius-sm: 6px; --radius-md: 12px; --radius-lg: 24px; --radius-full: 999px;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Text styles from Figma (heading/xl, heading/lg, heading/md, body/md, body/sm, button/md) */
+.text-heading-xl { font: 700 56px/64px var(--font-sans); }
+.text-heading-lg { font: 700 36px/44px var(--font-sans); }
+.text-heading-md { font: 600 24px/32px var(--font-sans); }
+.text-body-md    { font: 400 16px/24px var(--font-sans); }
+.text-body-sm    { font: 400 14px/20px var(--font-sans); }
+.text-button-md  { font: 600 16px/24px var(--font-sans); }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font-sans); }

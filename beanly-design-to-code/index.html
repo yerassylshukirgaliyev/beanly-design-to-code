@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf7f2">
+    <meta name="description" content="Small-batch coffee, roasted to order and delivered to your door.">
+    <title>Beanly — Fresh coffee, delivered</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+          <a class="navbar__logo" href="#home">Beanly</a>
+          <div class="navbar__links">
+            <a href="#coffee">Coffee</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#about">About</a>
+          </div>
+          <a class="btn btn--primary btn--md navbar__cta" href="#signup">Subscribe</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="section-hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <h1 class="hero-title text-heading-xl" id="hero-title">Fresh coffee, delivered to your door.</h1>
+            <p class="hero-subtitle text-body-md">Small-batch roasts from three origins, shipped weekly. Pause or cancel any time.</p>
+            <div class="hero-actions">
+              <a class="btn btn--primary btn--lg" href="#pricing">Start my box</a>
+              <a class="btn btn--secondary btn--lg" href="#coffee">See roasts</a>
+            </div>
+          </div>
+          <div class="hero-image" role="img" aria-label="Coffee image placeholder"></div>
+        </section>
+
+        <section class="section-features" id="about" aria-labelledby="features-title">
+          <h2 class="features-title text-heading-lg" id="features-title">Why Beanly</h2>
+          <div class="features-row">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"></div>
+              <h3 class="feature-title text-heading-md">Roasted to order</h3>
+              <p class="feature-text text-body-md">Beans are roasted the day before they ship, never sit on a shelf.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"></div>
+              <h3 class="feature-title text-heading-md">Pick your origin</h3>
+              <p class="feature-text text-body-md">Choose from Ethiopia, Colombia and Kenya, or let us surprise you.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"></div>
+              <h3 class="feature-title text-heading-md">Pause any time</h3>
+              <p class="feature-text text-body-md">Skip a week or cancel in two clicks. No questions asked.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-pricing" id="pricing" aria-labelledby="pricing-title">
+          <h2 class="pricing-title text-heading-lg" id="pricing-title">Pick your box</h2>
+          <div class="pricing-row" id="coffee">
+            <article class="plan-card">
+              <div class="plan-card__image" role="img" aria-label="Starter Box image placeholder"></div>
+              <div class="plan-card__body">
+                <h3 class="plan-card__title">Starter Box</h3>
+                <p class="plan-card__description">2 bags, 250 g each</p>
+                <div class="plan-card__price-row">
+                  <span class="plan-card__price">$14</span>
+                  <a class="btn btn--primary btn--md" href="#signup">Choose</a>
+                </div>
+              </div>
+            </article>
+            <article class="plan-card">
+              <div class="plan-card__image" role="img" aria-label="Explorer Box image placeholder"></div>
+              <div class="plan-card__body">
+                <h3 class="plan-card__title">Explorer Box</h3>
+                <p class="plan-card__description">4 bags, 4 origins</p>
+                <div class="plan-card__price-row">
+                  <span class="plan-card__price">$29</span>
+                  <a class="btn btn--primary btn--md" href="#signup">Choose</a>
+                </div>
+              </div>
+            </article>
+            <article class="plan-card">
+              <div class="plan-card__image" role="img" aria-label="Roaster's Choice image placeholder"></div>
+              <div class="plan-card__body">
+                <h3 class="plan-card__title">Roaster's Choice</h3>
+                <p class="plan-card__description">Surprise 1 kg every month</p>
+                <div class="plan-card__price-row">
+                  <span class="plan-card__price">$49</span>
+                  <a class="btn btn--primary btn--md" href="#signup">Choose</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-cta" id="signup" aria-labelledby="cta-title">
+          <div class="cta-band">
+            <div class="cta-copy">
+              <h2 class="cta-title text-heading-lg" id="cta-title">Get your first bag free</h2>
+              <p class="cta-text text-body-md">Join 12,000 coffee lovers. Enter your email and we will start your box.</p>
+            </div>
+            <form class="signup-card" action="#signup" method="get">
+              <div class="input">
+                <label class="input__label" for="email">Email</label>
+                <input class="input__field" id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+                <span class="input__helper">We never share your email</span>
+              </div>
+              <button class="btn btn--primary btn--lg btn--block" type="submit">Claim free bag</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="footer-logo" href="#home">Beanly</a>
+        <span class="footer-copy">© 2026 Beanly. All rights reserved.</span>
+      </footer>
+    </div>
+  </body>
+</html>
